@@ -1,0 +1,17 @@
+project:
+  name: counterparty-exposure-xva-lite
+  description: Example GBM simulation for equity-style exposure analytics
+
+simulation:
+  model: gbm
+  spot: 100.0
+  drift: 0.03
+  volatility: 0.22
+  horizon_years: 1.0
+  n_paths: 2000
+  n_steps: 52
+  seed: 7
+
+reporting:
+  max_plot_paths: 30
+  max_snapshot_paths: 25

@@ -1,0 +1,23 @@
+simulation_config: configs/simulation_gbm_example.yaml
+
+trades:
+  - id: long_core_forward
+    strike: 101.00501670841679
+    discount_rate: 0.01
+    notional: 1.0
+  - id: short_offset_forward
+    strike: 99.0
+    discount_rate: 0.01
+    notional: -0.75
+  - id: long_high_strike_forward
+    strike: 107.0
+    discount_rate: 0.01
+    notional: 0.55
+
+exposure:
+  pfe_levels:
+    - 0.95
+    - 0.99
+
+plotting:
+  pfe_level: 0.95

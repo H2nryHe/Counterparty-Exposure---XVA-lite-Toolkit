@@ -1,0 +1,12 @@
+simulation_config: configs/simulation_gbm_example.yaml
+
+trade:
+  type: illustrative_long_forward
+  strike: 101.00501670841679
+  discount_rate: 0.01
+  notional: 1.0
+
+exposure:
+  pfe_levels:
+    - 0.95
+    - 0.99

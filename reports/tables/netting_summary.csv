@@ -1,0 +1,2 @@
+n_trades,standalone_epe_sum,netted_epe,epe_reduction,epe_reduction_pct,standalone_max_ee_sum,netted_max_ee,max_ee_reduction,standalone_max_pfe_95_sum,netted_max_pfe_95,max_pfe_95_reduction,standalone_max_pfe_99_sum,netted_max_pfe_99,max_pfe_99_reduction
+3,11.860325539226373,3.150071342516381,8.710254196709993,0.7344026239332168,19.573536620039242,5.962559299837924,13.610977320201318,85.54535678115319,29.679041862490884,55.866314918662304,131.4466627720328,49.58236291835752,81.86429985367528

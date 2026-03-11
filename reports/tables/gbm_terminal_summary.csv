@@ -1,0 +1,2 @@
+spot,drift,volatility,horizon_years,n_paths,n_steps,terminal_mean,terminal_std,terminal_min,terminal_max
+100.0,0.03,0.22,1.0,2000,52,102.96786526866325,23.25989210266789,52.02175552871756,202.55631008950346

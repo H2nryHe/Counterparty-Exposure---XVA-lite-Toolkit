@@ -1,0 +1,13 @@
+simulation_config: configs/simulation_gbm_example.yaml
+portfolio_config: configs/netting_example.yaml
+collateral_config: configs/collateral_example.yaml
+
+credit:
+  hazard_rate: 0.02
+  recovery_rate: 0.4
+  discount_rate: 0.01
+
+exposure:
+  pfe_levels:
+    - 0.95
+    - 0.99

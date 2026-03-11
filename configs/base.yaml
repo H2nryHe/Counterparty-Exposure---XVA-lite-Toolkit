@@ -1,0 +1,27 @@
+project:
+  name: counterparty-exposure-xva-lite
+  seed: 42
+
+simulation:
+  model: gbm
+  spot: 100.0
+  drift: 0.02
+  volatility: 0.20
+  n_paths: 10000
+  n_steps: 24
+  horizon_years: 2.0
+  seed: 42
+
+portfolio:
+  netting_enabled: true
+  collateral_enabled: false
+
+collateral:
+  threshold: 1.0
+  minimum_transfer_amount: 0.5
+  call_interval_steps: 1
+
+credit:
+  recovery_rate: 0.4
+  hazard_rate: 0.02
+  discount_rate: 0.01

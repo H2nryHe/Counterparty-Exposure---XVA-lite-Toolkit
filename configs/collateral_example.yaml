@@ -1,0 +1,16 @@
+simulation_config: configs/simulation_gbm_example.yaml
+portfolio_config: configs/netting_example.yaml
+
+collateral:
+  threshold: 1.0
+  minimum_transfer_amount: 0.5
+  call_interval_steps: 2
+  initial_collateral: 0.0
+
+exposure:
+  pfe_levels:
+    - 0.95
+    - 0.99
+
+plotting:
+  pfe_level: 0.95
